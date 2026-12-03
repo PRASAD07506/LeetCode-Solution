@@ -429,4 +429,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/PRASAD07506/LeetCode-Solution/tree/master/0215-kth-largest-element-in-an-array) |
+## Backtracking
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/PRASAD07506/LeetCode-Solution/tree/master/0052-n-queens-ii) |
+## Algorithm X
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/PRASAD07506/LeetCode-Solution/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
